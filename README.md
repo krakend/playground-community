@@ -1,7 +1,6 @@
-![KrakenD Playground logo](logo.png)
+<p align="center"><img src="assets/banner.png" alt="KrakenD Playground: see the gateway working, end to end" width="100%" /></p>
 
-KrakenD Playground
-====
+# KrakenD Playground
 The KrakenD Playground is a demonstration environment that puts together the necessary pieces to get you started with our API Gateway, using example use-cases.
 
 As KrakenD is an API gateway, we have added surrounding services:
@@ -15,7 +14,7 @@ As KrakenD is an API gateway, we have added surrounding services:
 ## Demo video
 Click to play on Youtube (with subtitles)
 
-<a href="https://youtu.be/VtXXZRO84t8"><img src="https://i.ytimg.com/vi/VtXXZRO84t8/maxresdefault.jpg" width="600" heigth="600"></a>
+<a href="https://youtu.be/VtXXZRO84t8"><img src="https://i.ytimg.com/vi/VtXXZRO84t8/maxresdefault.jpg" width="600"></a>
 
 ## Services
 The docker-compose.yml includes the following services:
